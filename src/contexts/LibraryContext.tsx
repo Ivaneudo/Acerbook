@@ -1,4 +1,11 @@
-import React, { createContext, useContext, useMemo, useState, useCallback } from 'react';
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import { getDefaultBooks } from '../data/database';
 import {
   BookFormValues,
@@ -7,10 +14,12 @@ import {
   CategoryGroup,
   KpiMetrics,
   LibraryTab,
+  TopAuthorSummary,
   ViewMode,
 } from '../types/book';
 import {
   computeKpis,
+  getTopAuthors,
   groupBooksByCategoryAndAuthor,
   normalizeText,
   serializeDatabaseToJson,
@@ -91,6 +100,9 @@ interface LibraryContextValue {
   clearFilters: () => void;
   hasActiveFilters: boolean;
   kpis: KpiMetrics;
+  topAuthors: TopAuthorSummary[];
+  highlightedAuthor: string | null;
+  scrollToAuthor: (autor: string) => void;
   activeItems: BookRecord[];
   filteredItems: BookRecord[];
   groupedItems: CategoryGroup[];
@@ -128,11 +140,15 @@ export const LibraryProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [isFormModalOpen, setIsFormModalOpen] = useState(false);
   const [editingBook, setEditingBook] = useState<BookRecord | null>(null);
   const [pendingDelete, setPendingDelete] = useState<PendingDeleteTarget | null>(null);
+  const [highlightedAuthor, setHighlightedAuthor] = useState<string | null>(null);
+
+  const highlightTimerRef = useRef<number | null>(null);
 
   const setActiveTab = useCallback((tab: LibraryTab) => {
     setActiveTabState(tab);
     setSelectedCategory('Todas');
     setSelectedAuthor('Todos');
+    setHighlightedAuthor(null);
   }, []);
 
   const clearFilters = useCallback(() => {
@@ -156,6 +172,11 @@ export const LibraryProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const activeItems = useMemo(
     () => books.filter((book) => book.listas.includes(activeTab)),
     [books, activeTab]
+  );
+
+  const topAuthors = useMemo(
+    () => getTopAuthors(activeItems, 3),
+    [activeItems]
   );
 
   const categoriesWithCount = useMemo<CategoryCount[]>(() => {
@@ -220,6 +241,45 @@ export const LibraryProvider: React.FC<{ children: React.ReactNode }> = ({ child
     searchQuery.trim().length > 0 ||
     selectedCategory !== 'Todas' ||
     selectedAuthor !== 'Todos';
+
+  const scrollToAuthor = useCallback(
+    (autor: string) => {
+      const targetKey = normalizeText(autor);
+
+      const performScroll = () => {
+        const anchors = Array.from(
+          document.querySelectorAll<HTMLElement>('[data-author-anchor]')
+        );
+        const targetElement = anchors.find(
+          (el) => el.dataset.authorAnchor === targetKey
+        );
+
+        if (!targetElement) return;
+
+        targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setHighlightedAuthor(targetKey);
+
+        if (highlightTimerRef.current !== null) {
+          window.clearTimeout(highlightTimerRef.current);
+        }
+        highlightTimerRef.current = window.setTimeout(() => {
+          setHighlightedAuthor(null);
+        }, 2200);
+      };
+
+      const alreadyVisible = Array.from(
+        document.querySelectorAll<HTMLElement>('[data-author-anchor]')
+      ).some((el) => el.dataset.authorAnchor === targetKey);
+
+      if (alreadyVisible) {
+        performScroll();
+      } else {
+        clearFilters();
+        window.setTimeout(performScroll, 80);
+      }
+    },
+    [clearFilters]
+  );
 
   const findDuplicateTitle = useCallback(
     (title: string, ignoreId?: number): BookRecord | null => {
@@ -420,6 +480,9 @@ export const LibraryProvider: React.FC<{ children: React.ReactNode }> = ({ child
         clearFilters,
         hasActiveFilters,
         kpis,
+        topAuthors,
+        highlightedAuthor,
+        scrollToAuthor,
         activeItems,
         filteredItems,
         groupedItems,

@@ -1,9 +1,9 @@
-
 import {
   BookRecord,
   CategoryGroup,
   KpiMetrics,
   ReadingStatus,
+  TopAuthorSummary,
   UnifiedDatabaseFile,
 } from '../types/book';
 
@@ -131,6 +131,60 @@ export function computeKpis(books: BookRecord[]): KpiMetrics {
     totalReadingDays,
     booksWithDatesCount,
   };
+}
+
+export function getTopAuthors(items: BookRecord[], limit = 3): TopAuthorSummary[] {
+  const authorMap = new Map<
+    string,
+    { autor: string; count: number; categories: Map<string, number> }
+  >();
+
+  items.forEach((item) => {
+    const authorName = item.autor || 'Autor Desconhecido';
+    const key = normalizeText(authorName);
+
+    if (!authorMap.has(key)) {
+      authorMap.set(key, {
+        autor: authorName,
+        count: 0,
+        categories: new Map<string, number>(),
+      });
+    }
+
+    const entry = authorMap.get(key)!;
+    entry.count += 1;
+    const cat = item.categoria || 'Sem Categoria';
+    entry.categories.set(cat, (entry.categories.get(cat) || 0) + 1);
+  });
+
+  const sorted = Array.from(authorMap.values()).sort((a, b) => {
+    if (b.count !== a.count) {
+      return b.count - a.count;
+    }
+    return a.autor.localeCompare(b.autor, 'pt-BR');
+  });
+
+  return sorted.slice(0, limit).map((entry, index) => {
+    let primaryCategory = 'Sem Categoria';
+    let bestCatCount = -1;
+    entry.categories.forEach((catCount, catName) => {
+      if (catCount > bestCatCount) {
+        bestCatCount = catCount;
+        primaryCategory = catName;
+      }
+    });
+
+    if (entry.categories.size > 1) {
+      primaryCategory = `${primaryCategory} (+${entry.categories.size - 1})`;
+    }
+
+    return {
+      rank: (index + 1) as 1 | 2 | 3,
+      autor: entry.autor,
+      count: entry.count,
+      primaryCategory,
+    };
+  });
 }
 
 export function groupBooksByCategoryAndAuthor(items: BookRecord[]): CategoryGroup[] {

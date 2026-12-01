@@ -33,9 +33,18 @@ export const Th = styled.th`
   white-space: nowrap;
 `;
 
-export const Tr = styled.tr`
+interface TrProps {
+  isHighlighted?: boolean;
+}
+
+export const Tr = styled('tr', {
+  shouldForwardProp: (prop) => prop !== 'isHighlighted',
+})<TrProps>`
+  scroll-margin-top: 96px;
   border-bottom: 1px solid ${({ theme }) => theme.colors.surfaceBorder};
-  transition: background-color 0.18s ease;
+  background: ${({ theme, isHighlighted }) =>
+    isHighlighted ? theme.colors.primaryGlow : 'transparent'};
+  transition: background-color 0.25s ease;
 
   &:last-of-type {
     border-bottom: none;
