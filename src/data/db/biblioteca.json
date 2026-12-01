@@ -5,6 +5,66 @@
       "id": 1,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
+      "livro": "Perto do Coração Selvagem",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 2,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "O Lustre",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 3,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "A Cidade Sitiada",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 4,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Laços de Família",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 5,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "A Maçã no Escuro",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 6,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "A Legião Estrangeira",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 7,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
       "livro": "A paixão segundo G.H",
       "dataInicio": "17/12/2025",
       "dataFinal": "13/02/2026",
@@ -12,7 +72,37 @@
       "listas": ["acervo", "lidos"]
     },
     {
-      "id": 2,
+      "id": 8,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Para Não Esquecer",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 9,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Uma Aprendizagem ou o Livro dos Prazeres",
+      "dataInicio": "--",
+      "dataFinal": "--",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 10,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Felicidade Clandestina",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 11,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Água viva",
@@ -22,114 +112,24 @@
       "listas": ["acervo", "lidos"]
     },
     {
-      "id": 3,
+      "id": 12,
       "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Graciliano Ramos",
-      "livro": "Vidas Secas",
-      "dataInicio": "15/05/2026",
-      "dataFinal": "11/07/2026",
-      "tentativas": "3",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 4,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Machado de Assis",
-      "livro": "Dom Casmurro",
+      "autor": "Clarice Lispector",
+      "livro": "A Via Crucis do Corpo",
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
       "listas": ["acervo"]
     },
     {
-      "id": 5,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Machado de Assis",
-      "livro": "Memorias Póstumas de Brás Cuba",
-      "dataInicio": "26/11/2026",
-      "dataFinal": "",
-      "tentativas": "1",
-      "listas": ["acervo"]
-    },
-    {
-      "id": 6,
-      "categoria": "Poesia & Prosa Poética",
-      "autor": "Amanda Lovelace",
-      "livro": "A princesa salva a si mesma neste livro",
-      "dataInicio": "--",
-      "dataFinal": "--",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 7,
-      "categoria": "Poesia & Prosa Poética",
-      "autor": "Glaidson Oliveira",
-      "livro": "A Indecência das Borboletas (autografado)",
-      "dataInicio": "07/04/2025",
-      "dataFinal": "19/04/2025",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 8,
-      "categoria": "Poesia & Prosa Poética",
-      "autor": "Pedro Reis",
-      "livro": "Delírio: Emoções",
-      "dataInicio": "06/10/2023",
-      "dataFinal": "11/10/2023",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 9,
-      "categoria": "Romance Contemporâneo & Drama",
-      "autor": "Alice Oseman",
-      "livro": "Heartstopper",
-      "dataInicio": "--",
-      "dataFinal": "--",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 10,
-      "categoria": "Romance Contemporâneo & Drama",
-      "autor": "John Green",
-      "livro": "Quem é você, Alasca?",
-      "dataInicio": "23/04/2025",
-      "dataFinal": "26/02/2026",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 11,
-      "categoria": "Romance Contemporâneo & Drama",
-      "autor": "Victor Martins",
-      "livro": "Quinze dias",
-      "dataInicio": "20/04/2025",
-      "dataFinal": "21/04/2025",
-      "tentativas": "1",
-      "listas": ["acervo", "lidos"]
-    },
-    {
-      "id": 12,
-      "categoria": "Técnico / Tecnologia",
-      "autor": "O'Reilly",
-      "livro": "Fundamentos da Arquitetura de Software UAME",
-      "dataInicio": "26/11/2026",
-      "dataFinal": "",
-      "tentativas": "1",
-      "listas": ["acervo"]
-    },
-    {
       "id": 13,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
-      "livro": "Uma Aprendizagem ou o Livro dos Prazeres",
-      "dataInicio": "--",
-      "dataFinal": "--",
-      "tentativas": "1",
-      "listas": ["lidos"]
+      "livro": "Onde Estivestes de Noite",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
     },
     {
       "id": 14,
@@ -139,10 +139,150 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos"]
+      "listas": ["acervo", "lidos"]
     },
     {
       "id": 15,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Um Sopro de Vida",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 16,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "A Bela e a Fera",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 17,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "A Descoberta do Mundo",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 18,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Clarice Lispector",
+      "livro": "Outros Escritos",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 19,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Graciliano Ramos",
+      "livro": "Vidas Secas",
+      "dataInicio": "15/05/2026",
+      "dataFinal": "11/07/2026",
+      "tentativas": "3",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 20,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Machado de Assis",
+      "livro": "Dom Casmurro",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 21,
+      "categoria": "Literatura Brasileira / Clássicos",
+      "autor": "Machado de Assis",
+      "livro": "Memorias Póstumas de Brás Cuba",
+      "dataInicio": "26/11/2026",
+      "dataFinal": "",
+      "tentativas": "1",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 22,
+      "categoria": "Poesia & Prosa Poética",
+      "autor": "Amanda Lovelace",
+      "livro": "A princesa salva a si mesma neste livro",
+      "dataInicio": "--",
+      "dataFinal": "--",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 23,
+      "categoria": "Poesia & Prosa Poética",
+      "autor": "Glaidson Oliveira",
+      "livro": "A Indecência das Borboletas (autografado)",
+      "dataInicio": "07/04/2025",
+      "dataFinal": "19/04/2025",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 24,
+      "categoria": "Poesia & Prosa Poética",
+      "autor": "Pedro Reis",
+      "livro": "Delírio: Emoções",
+      "dataInicio": "06/10/2023",
+      "dataFinal": "11/10/2023",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 25,
+      "categoria": "Romance Contemporâneo & Drama",
+      "autor": "Alice Oseman",
+      "livro": "Heartstopper",
+      "dataInicio": "--",
+      "dataFinal": "--",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 26,
+      "categoria": "Romance Contemporâneo & Drama",
+      "autor": "John Green",
+      "livro": "Quem é você, Alasca?",
+      "dataInicio": "23/04/2025",
+      "dataFinal": "26/02/2026",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 27,
+      "categoria": "Romance Contemporâneo & Drama",
+      "autor": "Victor Martins",
+      "livro": "Quinze dias",
+      "dataInicio": "20/04/2025",
+      "dataFinal": "21/04/2025",
+      "tentativas": "1",
+      "listas": ["acervo", "lidos"]
+    },
+    {
+      "id": 28,
+      "categoria": "Técnico / Tecnologia",
+      "autor": "O'Reilly",
+      "livro": "Fundamentos da Arquitetura de Software UAME",
+      "dataInicio": "26/11/2026",
+      "dataFinal": "",
+      "tentativas": "1",
+      "listas": ["acervo"]
+    },
+    {
+      "id": 29,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "José Mauro de Vasconcelos",
       "livro": "O Meu Pé de Laranja Lima",
@@ -152,7 +292,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 16,
+      "id": 30,
       "categoria": "Romance Contemporâneo & Drama",
       "autor": "Beth O'Leary",
       "livro": "Teto para dois",
@@ -162,7 +302,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 17,
+      "id": 31,
       "categoria": "Romance Contemporâneo & Drama",
       "autor": "Beth O'Leary",
       "livro": "A Troca",
@@ -172,7 +312,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 18,
+      "id": 32,
       "categoria": "Romance Contemporâneo & Drama",
       "autor": "John Green",
       "livro": "A culpa é das estrelas",
@@ -182,7 +322,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 19,
+      "id": 33,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: MAU COMEÇO",
@@ -192,7 +332,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 20,
+      "id": 34,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: A SALA DOS RÉPTEIS",
@@ -202,7 +342,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 21,
+      "id": 35,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O LADO DAS SANGUESUGAS",
@@ -212,7 +352,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 22,
+      "id": 36,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: SERARIA BAIXO-ASTRAL",
@@ -222,7 +362,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 23,
+      "id": 37,
       "categoria": "Mistério & Suspense (Jovem Adulto)",
       "autor": "Jennifer Lynn Barnes",
       "livro": "Jogos de Herança",
@@ -232,7 +372,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 24,
+      "id": 38,
       "categoria": "Mistério & Suspense (Jovem Adulto)",
       "autor": "Jennifer Lynn Barnes",
       "livro": "O Herdeiro Perdido",
@@ -242,7 +382,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 25,
+      "id": 39,
       "categoria": "Mistério & Suspense (Jovem Adulto)",
       "autor": "Jennifer Lynn Barnes",
       "livro": "A Aposta Final",
@@ -252,7 +392,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 26,
+      "id": 40,
       "categoria": "Infantojuvenil / Drama",
       "autor": "Penélope Martins",
       "livro": "Minha vida não é cor-de-rosa",
@@ -262,7 +402,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 27,
+      "id": 41,
       "categoria": "Poesia & Prosa Poética",
       "autor": "Igor Pires da Silva",
       "livro": "Textos Cruéis de Mais para Serem Lidos Rapidamente",
@@ -272,7 +412,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 28,
+      "id": 42,
       "categoria": "Poesia & Prosa Poética",
       "autor": "Igor Pires da Silva",
       "livro": "Textos Cruéis de Mais para Serem Lidos Rapidamente: Onde Dorme o Coração",
@@ -282,7 +422,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 29,
+      "id": 43,
       "categoria": "Biografia & Memórias",
       "autor": "Malala Yousafzai",
       "livro": "Eu Sou Malala",
@@ -292,7 +432,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 30,
+      "id": 44,
       "categoria": "Não Identificados",
       "autor": "Autor Desconhecido",
       "livro": "//(livro que eu esqueci o nome)",
@@ -302,7 +442,7 @@
       "listas": ["lidos", "para_comprar"]
     },
     {
-      "id": 31,
+      "id": 45,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Todas as Cartas",
@@ -312,97 +452,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 32,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Perto do Coração Selvagem",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 33,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A descoberta do mundo",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 34,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A via crucis do corpo",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 35,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Felicidade clandestina",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 36,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Laços de família",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 37,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "O Lustre",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 38,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A Cidade Sitiada",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 39,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A Maçã no Escuro",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 40,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Um Sopro de Vida",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 41,
+      "id": 46,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Alguns Contos",
@@ -412,17 +462,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 42,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A Legião Estrangeira",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 43,
+      "id": 47,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "A Imitação da Rosa",
@@ -432,27 +472,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 44,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Onde Estivestes de Noite",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 45,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "A Bela e a Fera",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 46,
+      "id": 48,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Todos os Contos",
@@ -462,7 +482,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 47,
+      "id": 49,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "O Mistério do Coelho Pensante",
@@ -472,7 +492,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 48,
+      "id": 50,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "A Mulher que Matou os Peixes",
@@ -482,7 +502,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 49,
+      "id": 51,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "A Vida Íntima de Laura",
@@ -492,7 +512,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 50,
+      "id": 52,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Quase de Verdade",
@@ -502,7 +522,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 51,
+      "id": 53,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Como Nasceram as Estrelas",
@@ -512,7 +532,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 52,
+      "id": 54,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Visão do Esplendor",
@@ -522,7 +542,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 53,
+      "id": 55,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "De Corpo Inteiro",
@@ -532,17 +552,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 54,
-      "categoria": "Literatura Brasileira / Clássicos",
-      "autor": "Clarice Lispector",
-      "livro": "Para Não Esquecer",
-      "dataInicio": "",
-      "dataFinal": "",
-      "tentativas": "",
-      "listas": ["para_ler"]
-    },
-    {
-      "id": 55,
+      "id": 56,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Correio Feminino",
@@ -552,7 +562,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 56,
+      "id": 57,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Todas as Crônicas",
@@ -562,7 +572,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 57,
+      "id": 58,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Cartas Perto do Coração",
@@ -572,7 +582,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 58,
+      "id": 59,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Correspondências",
@@ -582,7 +592,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 59,
+      "id": 60,
       "categoria": "Literatura Brasileira / Clássicos",
       "autor": "Clarice Lispector",
       "livro": "Minhas Queridas",
@@ -592,7 +602,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 60,
+      "id": 61,
       "categoria": "Clássicos da Literatura Mundial",
       "autor": "Katherine Mansfield",
       "livro": "Êxtase e outros contos",
@@ -602,7 +612,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 61,
+      "id": 62,
       "categoria": "Clássicos da Literatura Mundial",
       "autor": "Liev Tolstoi",
       "livro": "Anna Kariênina",
@@ -612,7 +622,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 62,
+      "id": 63,
       "categoria": "Ficção Contemporânea & Drama",
       "autor": "Carla Madeira",
       "livro": "Véspera",
@@ -622,7 +632,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 63,
+      "id": 64,
       "categoria": "Ficção Contemporânea & Drama",
       "autor": "Carla Madeira",
       "livro": "A natureza da mordida",
@@ -632,7 +642,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 64,
+      "id": 65,
       "categoria": "Ficção Contemporânea & Drama",
       "autor": "Carla Madeira",
       "livro": "Tudo é rio",
@@ -642,7 +652,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 65,
+      "id": 66,
       "categoria": "Ficção Contemporânea & Drama",
       "autor": "Hanya Yanagihara",
       "livro": "Uma vida pequena",
@@ -652,7 +662,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 66,
+      "id": 67,
       "categoria": "Ficção Contemporânea & Drama",
       "autor": "Jeferson Tenório",
       "livro": "O avesso da pele",
@@ -662,7 +672,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 67,
+      "id": 68,
       "categoria": "Ficção Contemporânea & Realismo Mágico",
       "autor": "Socorro Acioli",
       "livro": "A Cabeça do Santo",
@@ -672,7 +682,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 68,
+      "id": 69,
       "categoria": "Ficção Contemporânea & Realismo Mágico",
       "autor": "Socorro Acioli",
       "livro": "Oração para Desaparecer",
@@ -682,7 +692,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 69,
+      "id": 70,
       "categoria": "Romance Contemporâneo & Drama",
       "autor": "Nelson Luiz de Carvalho",
       "livro": "O terceiro travesseiro",
@@ -692,7 +702,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 70,
+      "id": 71,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: INFERNO NO COLÉGIO INTERNO",
@@ -702,7 +712,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 71,
+      "id": 72,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O ELEVADOR ERSATZ",
@@ -712,7 +722,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 72,
+      "id": 73,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: A CIDADE SINISTRA DOS CORVOS",
@@ -722,7 +732,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 73,
+      "id": 74,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O HOSPITAL HOSTIL",
@@ -732,7 +742,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 74,
+      "id": 75,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O ESPETÁCULO CARNÍVORO",
@@ -742,7 +752,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 75,
+      "id": 76,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O ESCORREGADOR DE GELO",
@@ -752,7 +762,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 76,
+      "id": 77,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: A GRUTA GORGÔNEA",
@@ -762,7 +772,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 77,
+      "id": 78,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O PENÚLTIMO PERÍODO",
@@ -772,7 +782,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 78,
+      "id": 79,
       "categoria": "Aventura & Ficção Infantojuvenil",
       "autor": "Daniel Handler",
       "livro": "DESVENTURAS EM SÉRIE: O FIM",
@@ -782,7 +792,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 79,
+      "id": 80,
       "categoria": "Mistério & Suspense (Jovem Adulto)",
       "autor": "Jennifer Lynn Barnes",
       "livro": "Os irmãos Hawthorne",
@@ -792,7 +802,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 80,
+      "id": 81,
       "categoria": "Terror & Suspense",
       "autor": "Mark Miller",
       "livro": "Ninguém vai te ouvir gritar",
@@ -802,7 +812,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 81,
+      "id": 82,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Byung-Chul Han",
       "livro": "Sociedade do cansaço",
@@ -812,7 +822,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 82,
+      "id": 83,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Friedrich Nietzsche, Gabriel Valladão Silva",
       "livro": "Assim Falou Zaratustra",
@@ -822,7 +832,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 83,
+      "id": 84,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Gabriela Prioli",
       "livro": "Ideologias",
@@ -832,7 +842,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 84,
+      "id": 85,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Leandro Karnal",
       "livro": "Preconceito",
@@ -842,7 +852,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 85,
+      "id": 86,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Leandro Karnal",
       "livro": "O dilema do porco espinho",
@@ -852,7 +862,7 @@
       "listas": ["para_ler"]
     },
     {
-      "id": 86,
+      "id": 87,
       "categoria": "Filosofia, Sociologia & Política",
       "autor": "Platão e Edson Bini",
       "livro": "Apologia de Sócrates",
