@@ -1,5 +1,9 @@
 import styled from '@emotion/styled';
 
+interface AuthorBlockProps {
+  isHighlighted?: boolean;
+}
+
 export const SectionsStack = styled.div`
   display: flex;
   flex-direction: column;
@@ -64,10 +68,22 @@ export const AuthorGroupsWrapper = styled.div`
   gap: 22px;
 `;
 
-export const AuthorBlock = styled.div`
+export const AuthorBlock = styled('div', {
+  shouldForwardProp: (prop) => prop !== 'isHighlighted',
+})<AuthorBlockProps>`
   display: flex;
   flex-direction: column;
   gap: 12px;
+  scroll-margin-top: 96px;
+  border-radius: 14px;
+  padding: ${({ isHighlighted }) => (isHighlighted ? '12px' : '0')};
+  margin: ${({ isHighlighted }) => (isHighlighted ? '-12px' : '0')};
+  background: ${({ theme, isHighlighted }) =>
+    isHighlighted ? theme.colors.primaryGlow : 'transparent'};
+  box-shadow: ${({ theme, isHighlighted }) =>
+    isHighlighted ? `0 0 0 1px ${theme.colors.primary}` : 'none'};
+  transition: background-color 0.35s ease, box-shadow 0.35s ease,
+    padding 0.25s ease, margin 0.25s ease;
 `;
 
 export const AuthorHeader = styled.div`

@@ -6,6 +6,7 @@ import {
   formatReadingDays,
   getReadingDurationDays,
   getReadingStatus,
+  normalizeText,
 } from '../../utils/libraryUtils';
 import {
   ActionsCell,
@@ -38,7 +39,13 @@ function formatField(value?: string): string {
 }
 
 export const BookTable: React.FC<BookTableProps> = ({ items, isAcervo }) => {
-  const { activeTab, isReadOnlyProd, openEditModal, requestDeleteBook } = useLibrary();
+  const {
+    activeTab,
+    isReadOnlyProd,
+    openEditModal,
+    requestDeleteBook,
+    highlightedAuthor,
+  } = useLibrary();
   const showReadingColumns = isAcervo || activeTab === 'lidos';
 
   return (
@@ -74,9 +81,14 @@ export const BookTable: React.FC<BookTableProps> = ({ items, isAcervo }) => {
                 : status === 'Lendo'
                   ? 'Em andamento'
                   : '—';
+            const authorKey = normalizeText(item.autor);
 
             return (
-              <Tr key={item.id}>
+              <Tr
+                key={item.id}
+                data-author-anchor={authorKey}
+                isHighlighted={highlightedAuthor === authorKey}
+              >
                 <Td>
                   <MonoCell>#{String(item.id).padStart(2, '0')}</MonoCell>
                 </Td>

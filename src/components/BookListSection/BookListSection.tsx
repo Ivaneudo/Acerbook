@@ -1,6 +1,7 @@
 import React from 'react';
 import { BookX, Feather } from 'lucide-react';
 import { useLibrary } from '../../contexts/LibraryContext';
+import { normalizeText } from '../../utils/libraryUtils';
 import { BookCard } from '../BookCard/BookCard';
 import { BookTable } from '../BookTable/BookTable';
 import {
@@ -25,7 +26,13 @@ import {
 } from './BookListSection.styles';
 
 export const BookListSection: React.FC = () => {
-  const { groupedItems, viewMode, activeTab, clearFilters } = useLibrary();
+  const {
+    groupedItems,
+    viewMode,
+    activeTab,
+    clearFilters,
+    highlightedAuthor,
+  } = useLibrary();
   const isAcervo = activeTab === 'acervo';
 
   if (groupedItems.length === 0) {
@@ -67,30 +74,37 @@ export const BookListSection: React.FC = () => {
               <BookTable items={allCategoryItems} isAcervo={isAcervo} />
             ) : (
               <AuthorGroupsWrapper>
-                {categoryGroup.authors.map((authorGroup) => (
-                  <AuthorBlock key={authorGroup.autor}>
-                    <AuthorHeader>
-                      <AuthorIcon>
-                        <Feather size={14} />
-                      </AuthorIcon>
-                      <span>{authorGroup.autor}</span>
-                      <AuthorCount>
-                        ({authorGroup.items.length}{' '}
-                        {authorGroup.items.length === 1 ? 'obra' : 'obras'})
-                      </AuthorCount>
-                    </AuthorHeader>
+                {categoryGroup.authors.map((authorGroup) => {
+                  const authorKey = normalizeText(authorGroup.autor);
+                  return (
+                    <AuthorBlock
+                      key={authorGroup.autor}
+                      data-author-anchor={authorKey}
+                      isHighlighted={highlightedAuthor === authorKey}
+                    >
+                      <AuthorHeader>
+                        <AuthorIcon>
+                          <Feather size={14} />
+                        </AuthorIcon>
+                        <span>{authorGroup.autor}</span>
+                        <AuthorCount>
+                          ({authorGroup.items.length}{' '}
+                          {authorGroup.items.length === 1 ? 'obra' : 'obras'})
+                        </AuthorCount>
+                      </AuthorHeader>
 
-                    <CardsGrid>
-                      {authorGroup.items.map((item) => (
-                        <BookCard
-                          key={`${item.id}-${item.livro}`}
-                          item={item}
-                          isAcervo={isAcervo}
-                        />
-                      ))}
-                    </CardsGrid>
-                  </AuthorBlock>
-                ))}
+                      <CardsGrid>
+                        {authorGroup.items.map((item) => (
+                          <BookCard
+                            key={`${item.id}-${item.livro}`}
+                            item={item}
+                            isAcervo={isAcervo}
+                          />
+                        ))}
+                      </CardsGrid>
+                    </AuthorBlock>
+                  );
+                })}
               </AuthorGroupsWrapper>
             )}
           </CategoryBlock>

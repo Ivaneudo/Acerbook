@@ -1,4 +1,3 @@
-
 export type LibraryTab = 'acervo' | 'lidos' | 'para_ler' | 'para_comprar';
 
 export type ViewMode = 'grid' | 'table';
@@ -42,6 +41,13 @@ export interface KpiMetrics {
   acervoReadRatio: number;
   totalReadingDays: number;
   booksWithDatesCount: number;
+}
+
+export interface TopAuthorSummary {
+  rank: 1 | 2 | 3;
+  autor: string;
+  count: number;
+  primaryCategory: string;
 }
 
 export interface AuthorGroup {

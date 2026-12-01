@@ -10,6 +10,7 @@ import { Footer } from './components/Footer/Footer';
 import { HeroHeader } from './components/HeroHeader/HeroHeader';
 import { Navbar } from './components/Navbar/Navbar';
 import { ToastContainer } from './components/ToastContainer/ToastContainer';
+import { TopAuthorsHighlight } from './components/TopAuthorsHighlight/TopAuthorsHighlight';
 import { LibraryProvider } from './contexts/LibraryContext';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ToastProvider } from './contexts/ToastContext';
@@ -25,6 +26,7 @@ export const App: React.FC = () => {
             <MainContainer>
               <HeroHeader />
               <DashboardKpis />
+              <TopAuthorsHighlight />
               <FilterBar />
               <BookListSection />
               <Footer />
