@@ -9,7 +9,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 2,
@@ -19,7 +21,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 3,
@@ -29,7 +33,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 4,
@@ -39,7 +45,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 5,
@@ -49,7 +57,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 6,
@@ -59,7 +69,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 7,
@@ -69,7 +81,10 @@
       "dataInicio": "17/12/2025",
       "dataFinal": "13/02/2026",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 8,
@@ -79,7 +94,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 9,
@@ -89,7 +106,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 10,
@@ -99,7 +119,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 11,
@@ -109,7 +131,10 @@
       "dataInicio": "13/07/2026",
       "dataFinal": "22/09/2026",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 12,
@@ -119,7 +144,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 13,
@@ -129,7 +156,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 14,
@@ -139,7 +168,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 15,
@@ -149,7 +181,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 16,
@@ -159,7 +193,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 17,
@@ -169,7 +205,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 18,
@@ -179,7 +217,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 19,
@@ -189,7 +229,10 @@
       "dataInicio": "15/05/2026",
       "dataFinal": "11/07/2026",
       "tentativas": "3",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 20,
@@ -199,7 +242,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 21,
@@ -209,7 +254,9 @@
       "dataInicio": "26/11/2026",
       "dataFinal": "",
       "tentativas": "1",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 22,
@@ -219,7 +266,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 23,
@@ -229,7 +279,10 @@
       "dataInicio": "07/04/2025",
       "dataFinal": "19/04/2025",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 24,
@@ -239,7 +292,10 @@
       "dataInicio": "06/10/2023",
       "dataFinal": "11/10/2023",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 25,
@@ -249,7 +305,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 26,
@@ -259,7 +318,10 @@
       "dataInicio": "23/04/2025",
       "dataFinal": "26/02/2026",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 27,
@@ -269,7 +331,10 @@
       "dataInicio": "20/04/2025",
       "dataFinal": "21/04/2025",
       "tentativas": "1",
-      "listas": ["acervo", "lidos"]
+      "listas": [
+        "acervo",
+        "lidos"
+      ]
     },
     {
       "id": 28,
@@ -279,7 +344,9 @@
       "dataInicio": "26/11/2026",
       "dataFinal": "",
       "tentativas": "1",
-      "listas": ["acervo"]
+      "listas": [
+        "acervo"
+      ]
     },
     {
       "id": 29,
@@ -289,7 +356,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 30,
@@ -299,7 +369,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 31,
@@ -309,7 +382,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 32,
@@ -319,7 +395,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 33,
@@ -329,7 +408,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 34,
@@ -339,7 +421,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 35,
@@ -349,7 +434,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 36,
@@ -359,7 +447,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 37,
@@ -369,7 +460,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 38,
@@ -379,7 +473,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 39,
@@ -389,7 +486,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 40,
@@ -399,7 +499,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 41,
@@ -409,7 +512,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 42,
@@ -419,7 +525,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 43,
@@ -429,7 +538,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 44,
@@ -439,7 +551,10 @@
       "dataInicio": "--",
       "dataFinal": "--",
       "tentativas": "1",
-      "listas": ["lidos", "para_comprar"]
+      "listas": [
+        "lidos",
+        "para_comprar"
+      ]
     },
     {
       "id": 45,
@@ -449,7 +564,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 46,
@@ -459,7 +576,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 47,
@@ -469,7 +588,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 48,
@@ -479,7 +600,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 49,
@@ -489,7 +612,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 50,
@@ -499,7 +624,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 51,
@@ -509,7 +636,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 52,
@@ -519,7 +648,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 53,
@@ -529,7 +660,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 54,
@@ -539,7 +672,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 55,
@@ -549,7 +684,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 56,
@@ -559,7 +696,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 57,
@@ -569,7 +708,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 58,
@@ -579,7 +720,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 59,
@@ -589,7 +732,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 60,
@@ -599,7 +744,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 61,
@@ -609,7 +756,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 62,
@@ -619,7 +768,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 63,
@@ -629,7 +780,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 64,
@@ -639,7 +792,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 65,
@@ -649,7 +804,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 66,
@@ -659,7 +816,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 67,
@@ -669,7 +828,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 68,
@@ -679,7 +840,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 69,
@@ -689,7 +852,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 70,
@@ -699,7 +864,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 71,
@@ -709,7 +876,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 72,
@@ -719,7 +888,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 73,
@@ -729,7 +900,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 74,
@@ -739,7 +912,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 75,
@@ -749,7 +924,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 76,
@@ -759,7 +936,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 77,
@@ -769,7 +948,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 78,
@@ -779,7 +960,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 79,
@@ -789,7 +972,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 80,
@@ -799,7 +984,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 81,
@@ -809,7 +996,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 82,
@@ -819,7 +1008,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 83,
@@ -829,7 +1020,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 84,
@@ -839,7 +1032,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 85,
@@ -849,7 +1044,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 86,
@@ -859,7 +1056,9 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
     },
     {
       "id": 87,
@@ -869,7 +1068,45 @@
       "dataInicio": "",
       "dataFinal": "",
       "tentativas": "",
-      "listas": ["para_ler"]
+      "listas": [
+        "para_ler"
+      ]
+    },
+    {
+      "id": 88,
+      "categoria": "Filosofia, Sociologia & Política",
+      "autor": "Karl Marx",
+      "livro": "O Capital 1",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": [
+        "para_ler"
+      ]
+    },
+    {
+      "id": 89,
+      "categoria": "Filosofia, Sociologia & Política",
+      "autor": "Karl Marx",
+      "livro": "O Capital 2",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": [
+        "para_ler"
+      ]
+    },
+    {
+      "id": 90,
+      "categoria": "Filosofia, Sociologia & Política",
+      "autor": "Karl Marx",
+      "livro": "O Capital 3",
+      "dataInicio": "",
+      "dataFinal": "",
+      "tentativas": "",
+      "listas": [
+        "para_ler"
+      ]
     }
   ]
 }
